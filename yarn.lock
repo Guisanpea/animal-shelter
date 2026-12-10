@@ -2065,10 +2065,10 @@
   resolved "https://registry.yarnpkg.com/@next/env/-/env-16.5.0.tgz#4e5f8db3025999207b84ecd8cc317f08b0fd9d3a"
   integrity sha512-OjJ76ZNpTqioAHu8DI2MEx5J0hmHwaRHq/rN7KHb0HkjNiryFwvcQ+6hg3WrrFaIBrA7CyyeYm0Sbsy2FQw5uA==
 
-"@next/eslint-plugin-next@^16.5.0":
-  version "16.5.0"
-  resolved "https://registry.yarnpkg.com/@next/eslint-plugin-next/-/eslint-plugin-next-16.5.0.tgz#c627ff77b9fded80e64ecd5464db35274785a6b8"
-  integrity sha512-WpkNiHa3W2b04siR9xO6cqeR93bn5KKxEL8Rilm2XY5Gd6+XPM9jewGhAbXknYlnehQ87nhbTDsbkcJcYXoCtw==
+"@next/eslint-plugin-next@^16.5.1":
+  version "16.5.1"
+  resolved "https://registry.yarnpkg.com/@next/eslint-plugin-next/-/eslint-plugin-next-16.5.1.tgz#63e722e85c71be0f38e69a08ef6c698e3d2138b6"
+  integrity sha512-3OZEjHBzhqx7EdtYsF0H+u4uDoebQoCsZvnMudKtLV03CYk8dCf2RO+JrvneQHjjlSckQT8QAY7dDE9JRraqrg==
   dependencies:
     "@eslint-community/eslint-utils" "4.9.1"
     fast-glob "3.3.1"
