@@ -80,7 +80,7 @@
     "@types/supertest": "^7.2.1",
     "@typescript-eslint/eslint-plugin": "^8.75.0",
     "@typescript-eslint/parser": "^8.75.0",
-    "cypress": "^16.5.0",
+    "cypress": "^16.5.1",
     "dotenv-flow": "^4.1.0",
     "eslint": "^10.16.0",
     "eslint-config-prettier": "^10.1.9",
