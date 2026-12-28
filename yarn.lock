@@ -9718,10 +9718,10 @@ ts-loader@^9.6.2:
     picomatch "^4.0.0"
     source-map "^0.7.4"
 
-ts-morph@^29.1.0:
-  version "29.1.0"
-  resolved "https://registry.yarnpkg.com/ts-morph/-/ts-morph-29.1.0.tgz#a1ec69761b274e4a43bd66985db95a0a95da5dad"
-  integrity sha512-RZzXwnYyWvrgAkuDwom7zz6WsSjzY3/P6kw5cAhhl8efMpsKvC0DMZ4KgKJj2oWVmsIvCDGjrsfFPKNntm1zYg==
+ts-morph@^29.1.1:
+  version "29.1.1"
+  resolved "https://registry.yarnpkg.com/ts-morph/-/ts-morph-29.1.1.tgz#379f560cd54bf5764aa72ecba558af36f4b60f5e"
+  integrity sha512-kMrxKeOU/Uo4lqv6nieSW62h3QjYGT712tt9s/9ipszFbQeG5MFceFi6W1zK8+f3z/mXPmvDZlO/JIgbEYMZfg==
   dependencies:
     "@ts-morph/common" "~0.30.0"
     code-block-writer "^13.0.3"
